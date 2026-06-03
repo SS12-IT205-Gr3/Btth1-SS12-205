@@ -34,20 +34,16 @@ while True:
             
             total_quantity = 0
             total_amount = 0
-            stt = 1  # Biến đếm số thứ tự thủ công
+            stt = 1 
             
-            # Duyệt qua từng sản phẩm trong giỏ hàng
             for item in cart_items:
-                # Tính toán thành tiền của sản phẩm hiện tại
                 subtotal = item["number"] * item["price"]
                 
-                # Cộng dồn vào tổng giỏ hàng
                 total_quantity = total_quantity + item["number"]
                 total_amount = total_amount + subtotal
                 
-                # In ra màn hình (Sử dụng căn lề cơ bản bằng \t hoặc f-string cố định khoảng cách)
                 print(f"{stt:<3} | {item['id']:<5} | {item['name']:<25} | {item['number']:<2} | {item['price']:<11} | {subtotal}")
-                stt = stt + 1 # Tăng số thứ tự lên 1
+                stt = stt + 1 
                 
             print("-" * 75)
             print(f"⇒ Tổng số lượng sản phẩm trong giỏ: {total_quantity}")
@@ -82,7 +78,7 @@ while True:
         
     elif choice == "5":
         print("\nCảm ơn bạn đã sử dụng hệ thống. Tạm biệt!")
-        break  # Bẻ gãy vòng lặp while True để thoát chương trình
+        break  
         
     else:
         print("Lựa chọn không hợp lệ! Vui lòng nhập lại số từ 1 đến 5.")
